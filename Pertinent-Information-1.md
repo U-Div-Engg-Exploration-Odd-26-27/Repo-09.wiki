@@ -170,6 +170,40 @@ Auto Cleaning & LED Display for Easy Use: Enjoy the convenience of automatic cle
 Compact Design for Any Kitchen: This 3.8L countertop waste processor fits seamlessly into any kitchen, regardless of size. Its user-friendly design and advanced features improve your waste conversion process without overwhelming your counter space.
 Sustainable & Convenient Waste Processor at Home: Enjoy the benefits of home waste conversion without the mess or odors. This electric waste processor is designed for ease of use, sustainability, and a cleaner, greener kitchen.
 
+pertinant information 8
+
+
+🌱 ELECTRIC FOOD COMPOSTER
+
+Model: 4.2 L Electric Food Waste Composting Machine Type: Electric Food Waste Disposal & Composting Processor Origin: China Price: ₹8,326*
+
+▪ Quick Specs
+
+Capacity: 4.2 L
+
+Power: Electric operation
+
+Application: Kitchen & garden waste
+
+Minimum Order: 1 piece
+
+Package Weight: 0.5 kg
+
+Shipping: Worldwide / India
+
+⭐ Key Features
+
+⚡ Electric processing – Quickly processes food waste
+
+♻️ Waste reduction – Converts kitchen waste into compost-like material
+
+🌱 Garden-friendly – Processed waste can be used for gardening
+
+🏠 Compact design – Suitable for home kitchens
+
+🧹 Easy waste management – Reduces the amount of food waste sent to disposal
+
+🔄 Simple operation – Designed for convenient everyday use
 
 
 
