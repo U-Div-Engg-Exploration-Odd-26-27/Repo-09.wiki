@@ -171,6 +171,8 @@ Compact Design for Any Kitchen: This 3.8L countertop waste processor fits seamle
 Sustainable & Convenient Waste Processor at Home: Enjoy the benefits of home waste conversion without the mess or odors. This electric waste processor is designed for ease of use, sustainability, and a cleaner, greener kitchen.
 
 pertinant information 8
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/15a9aa4d-2a58-4909-9ac2-b37816aceaf3" />
+
 
 
 🌱 ELECTRIC FOOD COMPOSTER
