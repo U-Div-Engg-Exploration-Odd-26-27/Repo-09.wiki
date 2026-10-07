@@ -74,14 +74,25 @@ Price
 
 
 Pertinant information 3
-<img width="679" height="679" alt="image" src="https://github.com/user-attachments/assets/a2808822-a3aa-4b1b-b31a-f9d9ff76e822" />
+<img width="590" height="499" alt="image" src="https://github.com/user-attachments/assets/3df1ce63-4021-4723-9df9-e546bfd64e16" />
+<html>
+<body>
+<!--StartFragment-->
+Capacity per day | 450 ltrs 20 kg.per day
+-- | --
+Process time | 30 - 35 days
+Automation grade | Manual
+Machine type | In vessel
+Material | MS powder coat
+Usage/Application | Organic Waste Composting
+Capacity | 450 ltrs 20 kg per day
+Quality Of Compost | High Quality
+Type Of Waste | Organic Waste
+Special Feature | Air Circulating All Around
 
-co-Conscious Kitchen Solution:** Reduce your carbon footprint and contribute to a sustainable lifestyle by easily composting food scraps right in your kitchen. Trust in our reliable technology to help you achieve your eco-friendly goals. Designed for environmentally-conscious consumers.
-Effortless Composting, Rich Compost Results:** Our advanced technology efficiently breaks down food scraps, yielding nutrient-rich compost ideal for your garden or houseplants. Enjoy the convenience of a hassle-free composting process with minimal effort required.
-Quiet Operation & Compact Design:** Enjoy a small, quiet appliance perfect for even the smallest kitchen countertops. Experience the benefits of composting without noise disturbance or taking up valuable counter space.
-Easy to Use and Maintain:** Simply load your food waste and let the composter do the work. The compact design and straightforward operation make composting simple and enjoyable. Clean-up is a breeze!
-Reduce Kitchen Waste, Improve Your Environment:** Minimize unpleasant odors and unsightly waste bins. The composter addresses common household challenges associated with food waste disposal in an effective and simple way.
-price-19990
+<!--EndFragment-->
+</body>
+</html>
 
 
 pertinant information 4
