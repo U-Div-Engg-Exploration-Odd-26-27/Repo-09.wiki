@@ -73,7 +73,7 @@ Price
 
 
 
-Pertinant information 2
+Pertinant information 3
 <img width="679" height="679" alt="image" src="https://github.com/user-attachments/assets/a2808822-a3aa-4b1b-b31a-f9d9ff76e822" />
 
 co-Conscious Kitchen Solution:** Reduce your carbon footprint and contribute to a sustainable lifestyle by easily composting food scraps right in your kitchen. Trust in our reliable technology to help you achieve your eco-friendly goals. Designed for environmentally-conscious consumers.
@@ -84,7 +84,7 @@ Reduce Kitchen Waste, Improve Your Environment:** Minimize unpleasant odors and 
 price-19990
 
 
-pertinant information 3
+pertinant information 4
 
 <img width="679" height="679" alt="image" src="https://github.com/user-attachments/assets/99aa0aef-06b3-4cbf-9831-a7342ea227aa" />
 
@@ -108,4 +108,68 @@ Shape | Rectangular
 </body>
 </html>
 price 48990
+
+pertinant information 5
+
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/c1413ecd-cf0d-4c84-b6ec-b70285088b74" />
+<html>
+<body>
+<!--StartFragment-->
+Material | Steel
+-- | --
+Operating Type | Automatic
+Usage Level | Industrial Level
+Portable | No
+Power Source | Electric
+Moq | 1
+Product Unit | 1 Piece/Pieces
+Mop | 1
+Unit Type | Piece/Pieces
+Brand Name | Klimrus Sustainable Solution Pvt. Ltd.
+Price | 50000.00 INR (Approx.)
+
+<!--EndFragment-->
+</body>
+</html>
+
+pertinant information 6
+<img width="1080" height="749" alt="image" src="https://github.com/user-attachments/assets/aa0b938b-7bdb-47ea-a672-b9f3a92c763f" />
+Product Specifications
+Capacity
+15 Tons Per Day
+Automation Grade
+Semi-Automatic
+Material
+Mild Steel
+Power
+Three Phase
+Motor Power
+5 HP
+Voltage
+380 V
+price-148000
+
+pertinantinformation 7
+<img width="1122" height="1402" alt="image" src="https://github.com/user-attachments/assets/ac817fa4-1946-4fc2-9f66-606131b1e251" />
+<html>
+<body>
+<!--StartFragment-->
+Material | Alloy Steel, Plastic, Steel
+-- | --
+Colour | White
+Brand | OURO NOVA
+Capacity | 3.8 Liters
+Item Weight | 9.5 Kilograms
+
+<!--EndFragment-->
+</body>
+</html>
+Effortless Waste Processing for a Greener Kitchen: This electric waste processor simplifies waste management, making sustainable living convenient for busy individuals and families. Experience the ease of odorless waste conversion right on your countertop.
+Odorless Waste Processing & Reduced Waste: The advanced technology features an odor-filtration system, guaranteeing a pleasant kitchen experience while significantly reducing your household waste. Efficiently break down food scraps and reduce your environmental impact.
+Auto Cleaning & LED Display for Easy Use: Enjoy the convenience of automatic cleaning and a clear LED display for effortless operation and monitoring. The composter handles kitchen waste efficiently, minimizing effort and maximizing results.
+Compact Design for Any Kitchen: This 3.8L countertop waste processor fits seamlessly into any kitchen, regardless of size. Its user-friendly design and advanced features improve your waste conversion process without overwhelming your counter space.
+Sustainable & Convenient Waste Processor at Home: Enjoy the benefits of home waste conversion without the mess or odors. This electric waste processor is designed for ease of use, sustainability, and a cleaner, greener kitchen.
+
+
+
 
