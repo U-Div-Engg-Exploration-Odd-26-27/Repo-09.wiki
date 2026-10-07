@@ -114,11 +114,12 @@ Brand | EcoSense Pro
 Capacity | 21 Liters
 Product Dimensions | 40.4L x 34.8W x 52.2H Centimeters
 Shape | Rectangular
+price-48990
 
 <!--EndFragment-->
 </body>
 </html>
-price 48990
+
 
 pertinant information 5
 
@@ -180,6 +181,7 @@ Odorless Waste Processing & Reduced Waste: The advanced technology features an o
 Auto Cleaning & LED Display for Easy Use: Enjoy the convenience of automatic cleaning and a clear LED display for effortless operation and monitoring. The composter handles kitchen waste efficiently, minimizing effort and maximizing results.
 Compact Design for Any Kitchen: This 3.8L countertop waste processor fits seamlessly into any kitchen, regardless of size. Its user-friendly design and advanced features improve your waste conversion process without overwhelming your counter space.
 Sustainable & Convenient Waste Processor at Home: Enjoy the benefits of home waste conversion without the mess or odors. This electric waste processor is designed for ease of use, sustainability, and a cleaner, greener kitchen.
+price-29999
 
 pertinant information 8
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/15a9aa4d-2a58-4909-9ac2-b37816aceaf3" />
