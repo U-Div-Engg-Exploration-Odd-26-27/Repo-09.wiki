@@ -144,24 +144,9 @@ Price | 50000.00 INR (Approx.)
 </body>
 </html>
 
-pertinant information 6
-<img width="1080" height="749" alt="image" src="https://github.com/user-attachments/assets/aa0b938b-7bdb-47ea-a672-b9f3a92c763f" />
-Product Specifications
-Capacity
-15 Tons Per Day
-Automation Grade
-Semi-Automatic
-Material
-Mild Steel
-Power
-Three Phase
-Motor Power
-5 HP
-Voltage
-380 V
-price-148000
 
-pertinantinformation 7
+
+pertinantinformation 6
 <img width="1122" height="1402" alt="image" src="https://github.com/user-attachments/assets/ac817fa4-1946-4fc2-9f66-606131b1e251" />
 <html>
 <body>
