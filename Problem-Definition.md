@@ -6,7 +6,9 @@ Creating a user and budget friendly compost making machine with maximum features
 
 * To convert organic waste such as vegetable peels, fruit waste, and dry leaves into nutrient-rich compost.
 
-* To reduce the amount of waste sent to landfills.
+* To accelerate the aerobic decomposition of organic waste
+
+* Cannot convert all organic waste into fully mature compost instantly, but can convert it takes some time of days to weeks.
 
 * To speed up the composting process through proper mixing, aeration, and moisture control.
 
@@ -30,17 +32,13 @@ Creating a user and budget friendly compost making machine with maximum features
 
  3. Constraints
 
-* Maximum capacity: Can process only 2–5 kg of organic waste per batch, depending on the machine model.
+* Maximum capacity: Can process only 4–5 kg of organic waste per batch, depending on the machine model.
 
 * Power supply: Requires a 230 V AC electrical supply for motor-operated functions.
 
-* Waste size: Large food scraps and branches must be cut into smaller pieces before loading.
+* Waste size: Large food scraps and branches must be of 4/5kg that must be cut into smaller pieces before loading.
 
-* Moisture level: Excess water can cause foul odours and slow down proper composting.
-
-* Processing time: Cannot convert all organic waste into fully mature compost instantly; decomposition may take several days to weeks or longer.
-
-* Material limitation: Cannot process plastic, glass, metal, or other non-biodegradable materials.
+* Processing time: decomposition may take several days to weeks or longer.
 
 * Space limitation: The machine must fit within 2-3 sq feet area.
 
