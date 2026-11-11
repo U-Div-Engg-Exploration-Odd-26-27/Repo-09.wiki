@@ -1,6 +1,4 @@
-Creating a user and budget friendly compost making machine with maximum features. The main focus is on strudy low cost materials which we can find and build it in a unique way
-
- A compost making machine helps convert organic waste into useful manure while reducing environmental pollution. Its performance depends on cost, capacity, electricity, maintenance, and operating conditions.
+Creating a user friendly compost making machine with maximum features. A compost making machine helps convert organic waste into useful manure. 
 
  1. Objective
 
@@ -32,11 +30,11 @@ Creating a user and budget friendly compost making machine with maximum features
 
  3. Constraints
 
-* Maximum capacity: Can process only 4–5 kg of organic waste per batch, depending on the machine model.
+* Maximum capacity: Can process only 4–5 kg of organic waste per batch.
 
 * Power supply: Requires a 230 V AC electrical supply for motor-operated functions.
 
-* Waste size: Large food scraps and branches must be of 4/5kg that must be cut into smaller pieces before loading.
+* Waste size: Food scraps and kitchen waste should not exceed 4/5kg.
 
 * Processing time: decomposition may take several days to weeks or longer.
 
