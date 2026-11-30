@@ -31,7 +31,7 @@ Kanishq - Cutting Blades
 
 
 Basavraj - Lid
-<img width="347" height="359" alt="Screenshot 2026-11-30 111800" src="https://github.com/user-attachments/assets/42723fca-71d3-48e1-abcb-3f83e460904a" />
+<img width="347" height="359" alt="Screenshot 2026-11-30 115738" src="https://github.com/user-attachments/assets/a101c518-ccf4-48cb-913f-e1e654843c73" />
 
 
 Bhuvanashree - LNKEY Bolt
