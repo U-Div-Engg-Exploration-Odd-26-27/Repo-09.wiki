@@ -1,12 +1,6 @@
-Parts done by Kanishq
-<img width="326" height="168" alt="Screenshot 2026-11-30 111743" src="https://github.com/user-attachments/assets/0d7d76e6-0498-48c9-8b6a-7c0bc355919a" />
-Mixing blades
-<img width="227" height="317" alt="Screenshot 2026-11-30 112007" src="https://github.com/user-attachments/assets/2025e44b-8fb0-4f8e-af3e-88b1c3d31b81" />
-Agiator
-<img width="151" height="137" alt="Screenshot 2026-11-30 111851" src="https://github.com/user-attachments/assets/384c7db7-35ee-41d3-9a3a-ee513e145012" />
-Battery
-Parts done by Basavraj
-<img width="312" height="403" alt="Screenshot 2026-11-30 113829" src="https://github.com/user-attachments/assets/491ed1b0-c819-43d1-b11f-327dbe7f8dd9" />
-Frame
-<img width="237" height="169" alt="Screenshot 2026-11-30 111547" src="https://github.com/user-attachments/assets/2da652fd-477e-435e-87ba-24973c27a447" />
-Motor
+<img width="338" height="338" alt="Screenshot 2026-12-24 180931" src="https://github.com/user-attachments/assets/27136452-d23e-4a2d-ba63-48e16a002411" />
+Body frame support - it helps the machine to be fixed in a particular position
+<img width="319" height="113" alt="Screenshot 2026-12-24 181059" src="https://github.com/user-attachments/assets/6690a3a1-ad8e-482a-9883-481cb0aae819" />
+Lower body support - it helps the machine to remain intact in one place
+<img width="292" height="307" alt="Screenshot 2026-12-24 181416" src="https://github.com/user-attachments/assets/9553fb44-f437-4a94-ba56-862fd0016d27" />
+Pipe - it is the main body part of the compost making machine where compost is prepared
